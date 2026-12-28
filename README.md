@@ -40,6 +40,7 @@ node calc.mjs --model=happywan --resolution=480p --secondsPerClip=5 --clipsPerMo
   - **`$3.99` one-time trial pack** = **35 never-expiring credits** (~7 MiniMax-H3 Fast 5s clips)
   - **Starter `$9.90` / 100 never-expiring credits** (`$0.099/cr`), automatic refund on failed upstream jobs
 - Transparent credit breakdown: [renderzy.com/pricing](https://renderzy.com/pricing/)
+- Developer REST API v1 docs & live JSON pricing: [renderzy.com/docs](https://renderzy.com/docs/) · [`GET /api/pricing`](https://renderzy.com/api/pricing)
 - Creator tutorials / affiliate program (**25% lifetime** via Creem): [renderzy.com/affiliates](https://renderzy.com/affiliates/)
 
 ---
