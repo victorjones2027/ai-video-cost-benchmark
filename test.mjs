@@ -90,3 +90,13 @@ test("CLI --live --break-even --json pulls real Renderzy pricing and 3 video mod
   assert.ok(slugs.has("wan-3-0"));
   assert.deepEqual(data.plansUsd, [15, 29, 59, 99]);
 });
+
+test("competitor-entry-thresholds-dec-2026.csv contains 10 verified providers including Renderzy and fal.ai", async () => {
+  const fs = await import("node:fs/promises");
+  const csv = await fs.readFile(new URL("./data/competitor-entry-thresholds-dec-2026.csv", import.meta.url), "utf8");
+  const lines = csv.trim().split(/\r?\n/);
+  assert.equal(lines.length, 11);
+  assert.ok(lines.some((l) => l.startsWith("Renderzy,one_time_credits,3.99,")));
+  assert.ok(lines.some((l) => l.startsWith("fal.ai,prepaid_api_per_sec,10.00,")));
+  assert.ok(lines.some((l) => l.startsWith("kie.ai,prepaid_api_credits,5.00,")));
+});

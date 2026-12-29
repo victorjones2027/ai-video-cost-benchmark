@@ -1,0 +1,11 @@
+provider,billing_model,min_entry_usd,credit_expiry,web_api_unified,failed_job_auto_refund,unused_pack_refund,verified_date
+Renderzy,one_time_credits,3.99,never_expires,yes_web_rest_mcp,yes_100pct_atomic,7_days_full_0_fee,2026-12-29
+fal.ai,prepaid_api_per_sec,10.00,365_days,api_only,yes_unbilled_failures,n_a_prepaid,2026-12-29
+kie.ai,prepaid_api_credits,5.00,never_expires,api_focused,provider_dependent,unclear,2026-12-29
+wavespeed.ai,prepaid_api_per_sec,1.00,prepaid_balance,api_focused,unbilled_failures,n_a_prepaid,2026-12-29
+wan30.net,one_time_packs,14.90,never_expires,web_focused,yes_on_failure,strict_usage_cap,2026-12-29
+wan3.io,monthly_subscription,9.90,monthly_reset,web_focused,yes_on_failure,3_to_7d_up_to_8pct_fee,2026-12-29
+hailuoai.video,monthly_subscription,14.99,monthly_reset_topup_2yr,no_split_enterprise_api,disputed_on_filter_blocks,no_refund_on_subs,2026-12-29
+higgsfield.ai,monthly_subscription,19.00,monthly_reset,web_focused,support_gated,7d_0_credit_up_to_6pct_fee,2026-12-29
+pollo.ai,monthly_subscription_plus_addons,10.00,sub_resets_addons_never,web_focused,support_ticket,3d_le_50cr_addons_nonrefundable,2026-12-29
+krea.ai,monthly_subscription_plus_api,10.00,sub_resets_packs_90d,no_split_wallets,standard_terms,standard_sub_terms,2026-12-29
