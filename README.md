@@ -30,6 +30,10 @@ node calc.mjs --model=happywan --resolution=480p --secondsPerClip=5 --clipsPerMo
 
 Raw benchmark dataset: [`data/ai-video-cost-benchmark-dec-2026.csv`](data/ai-video-cost-benchmark-dec-2026.csv)
 
+![MiniMax H3 Break-Even Threshold (5s 768P-lite Clips/Month)](assets/chart-breakeven-2027.png)
+
+![MiniMax H3 vs HappyWan vs Wan 3.0 (Pro & Starter Rates)](assets/chart-per-second-cost-2027.png)
+
 | Model | 480P (USD/s) | 720P / 768P (USD/s) | 1080P / 2K (USD/s) | 5s Clip (720P/768P) |
 | :--- | :---: | :---: | :---: | :---: |
 | **[MiniMax-H3](https://renderzy.com/minimax-h3/)** | `~$0.03-$0.07/s` | `~$0.08/s` | `~$0.11-$0.13/s` (2K) | **`~$0.40`** |
