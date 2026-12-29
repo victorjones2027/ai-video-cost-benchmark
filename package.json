@@ -1,11 +1,12 @@
 {
   "name": "ai-video-cost-benchmark",
-  "version": "1.0.0",
-  "description": "Zero-dependency Dec 2026 cost comparator for MiniMax-H3, Wan 3.0, and HappyWan: official per-second API rates vs. expiring monthly subscriptions vs. never-expiring pay-per-use credits.",
+  "version": "1.1.0",
+  "description": "Zero-dependency cost & break-even comparator for MiniMax-H3, Wan 3.0, and HappyWan: live API pricing vs expiring monthly subscriptions ($15/$29/$59/$99) vs never-expiring pay-per-use credits.",
   "type": "module",
   "main": "calc.mjs",
   "scripts": {
-    "test": "node --test test.mjs"
+    "test": "node --test test.mjs",
+    "live": "node calc.mjs --live --break-even"
   },
   "keywords": [
     "minimax-h3",
@@ -13,7 +14,8 @@
     "happywan",
     "comfyui",
     "ai-video",
-    "pricing"
+    "pricing",
+    "break-even"
   ],
   "license": "MIT",
   "homepage": "https://renderzy.com/pricing/"

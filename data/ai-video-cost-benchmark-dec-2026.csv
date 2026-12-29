@@ -1,0 +1,14 @@
+model,modality,tier,duration_or_res,native_audio,credits,usd_at_starter_0099,usd_at_pro_0086,usd_per_sec_starter,usd_per_sec_pro,docs_url
+MiniMax-H3,video_t2v_i2v,768P Fast,5s,false,5,0.495,0.430,0.099,0.086,https://renderzy.com/minimax-h3/
+MiniMax-H3,video_t2v_i2v,768P HD,5s,false,9,0.891,0.774,0.178,0.155,https://renderzy.com/minimax-h3/
+MiniMax-H3,video_t2v_i2v,2K,5s,false,15,1.485,1.290,0.297,0.258,https://renderzy.com/minimax-h3/
+HappyWan,video_t2v_i2v,Standard,5s,true,6,0.594,0.516,0.119,0.103,https://renderzy.com/happywan/
+HappyWan,video_t2v_i2v,HD,5s,true,11,1.089,0.946,0.218,0.189,https://renderzy.com/happywan/
+HappyWan,video_t2v_i2v,Pro,5s,true,22,2.178,1.892,0.436,0.378,https://renderzy.com/happywan/
+Wan 3.0,video_t2v_i2v,Standard,5s,true,6,0.594,0.516,0.119,0.103,https://renderzy.com/wan-3-0/
+Wan 3.0,video_t2v_i2v,HD,5s,true,11,1.089,0.946,0.218,0.189,https://renderzy.com/wan-3-0/
+Wan 3.0,video_t2v_i2v,Pro,5s,true,22,2.178,1.892,0.436,0.378,https://renderzy.com/wan-3-0/
+Qwen Image 2.1 / 3.0,image_t2i,2.1 Pro / 3.0 Std,1 image,false,1,0.099,0.086,0.000,0.000,https://renderzy.com/qwen-image-2-1/
+Qwen Image 3.0,image_t2i,3.0 Pro 2K,1 image,false,2,0.198,0.172,0.000,0.000,https://renderzy.com/qwen-image-2-1/
+Seedream 5.5,image_t2i,Standard,1 image,false,1,0.099,0.086,0.000,0.000,https://renderzy.com/seedream-5-5/
+MiniMax-H3-Image,image_t2i,Standard,1 image,false,1,0.099,0.086,0.000,0.000,https://renderzy.com/minimax-h3-image/
