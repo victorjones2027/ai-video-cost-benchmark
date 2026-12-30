@@ -48,7 +48,7 @@ Raw comparison dataset: [`data/competitor-entry-thresholds-dec-2026.csv`](data/c
 
 | Provider | Minimum Entry (USD) | Credit Expiry | Web + API Unified? | Failed-Job & Unused-Pack Refunds |
 | :--- | :---: | :--- | :---: | :--- |
-| **[Renderzy](https://renderzy.com/pricing/#trial)** | **`$3.99`** (35 cr = 7 H3-lite clips) | **Never expires** | **Yes** (Web + REST + MCP) | **100% auto-refund** on failures + **7-day full refund** on unused packs |
+| **[Renderzy](https://renderzy.com/pricing/#trial)** | **`$3.99`** (35 cr = 11 `480P-lite` / 7 `768P-lite` clips) | **Never expires** | **Yes** (Web + REST + MCP) | **100% auto-refund** on failures + **7-day full refund** on unused packs |
 | **`fal.ai`** (bare API) | `$10.00` prepaid min | 365 days | API only | Failed renders unbilled (lower bare/s for high volume) |
 | **`kie.ai`** (API aggregator) | `$5.00-$10.00` prepaid | Never expires | API-focused | Provider dependent |
 | **`wan30.net`** (one-time) | `$14.90` Starter | Never expires | Web-focused | Strict usage caps |
@@ -72,6 +72,7 @@ Raw comparison dataset: [`data/competitor-entry-thresholds-dec-2026.csv`](data/c
 | **REST API Examples & 3-Shot Storyboard CLI (Vercel AI SDK / Python / n8n / ffmpeg)** | [victorjones2027/renderzy-api-examples](https://github.com/victorjones2027/renderzy-api-examples) |
 | **Zero-Dep MCP Server (`v1.0.2` on npm) + Agent Skill (`npx skills add`)** | [victorjones2027/renderzy-mcp-server](https://github.com/victorjones2027/renderzy-mcp-server) \| `npx -y renderzy-mcp-server` \| `npx skills add victorjones2027/renderzy-mcp-server` |
 | **Live Renderzy Pricing & REST API** | [renderzy.com/pricing/](https://renderzy.com/pricing/) \| [renderzy.com/docs/](https://renderzy.com/docs/) \| [`GET /api/pricing`](https://renderzy.com/api/pricing) |
+| **Deep-Dive Guides & Model Comparisons** | [Pay-As-You-Go AI Video API](https://renderzy.com/compare/pay-as-you-go-ai-video-api/) \| [Wan 3.0 vs MiniMax H3](https://renderzy.com/compare/wan-3-0-vs-minimax-h3/) \| [HappyWan API / n8n / MCP](https://renderzy.com/docs/happywan-api-n8n-mcp/) \| [ComfyUI 12 GB VRAM OOM Guide](https://renderzy.com/guides/comfyui-wan-out-of-memory-12gb/) \| [Seedream 5.5 Transparent RGBA API](https://renderzy.com/docs/seedream-5-5-transparent-background-api/) |
 
 ---
 
